@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crear cuenta</title>
+<link rel="stylesheet" href="crearcuenta.css">
+</head>
+
+<body>
+<h1>Crear una cuenta</h1>
+<form id="formulario" action="/registrar" method="post">
+    <label for="nombrecompleto">Nombre completo</label>
+    <input type="text" id="nombrecompleto" name="nombrecompleto" placeholder="Pepito perez"><br>
+    <label for="documento">Numero de identificacion</label>
+    <input type="text" id="documento" name="documento" placeholder="123456789"><br>
+    <label for="correoelectronico">Correo electronico</label>
+    <input type="email" id="correoelectronico" name="correoelectronico" placeholder="ejemplo@correo.com"><br>
+    <label for="telefono">Telefono</label>
+    <input type="text" id="telefono" name="telefono" placeholder="+57 3124567890"><br>
+    <label for="contraseña">Crear contraseña</label>
+    <input type="password" id="contraseña" name="contraseña" placeholder="Ingresa tu clave"><br>
+    <label for="camaras" >¿Para que planeas usar las camaras?</label>
+    <select name="para_la_camara" id="camaras">
+        <option>Seguridad del hogar</option>
+        <option>Vigilancia de un negocio</option>
+        <option>Monitoreo de empleados</option>
+        <option>Control de acceso (entradas y salidas)</option>
+        <option>Supervisión remota desde el celular</option>
+        <option>Otros</option>
+    </select><br>
+    <label for="opcion">¿Deseas alquilar o comprar?</label>
+    <select name="opcion" id="opcion">
+        <option>Alquilar</option>
+        <option>Comprar</option>
+    </select>
+    <button type="submit" style="cursor: pointer" href="Creadalacuenta.html" class="btn-auth">Crear Cuenta</button>
+</form>
+</section>
+<footer class="pie-de-pagina">
+     <table style="width: 100%;">
+        <tr>
+            <th><a href="#">Empresa</a></th>
+            <th><a href="#">Compra</a></th>
+            <th><a href="#">Experiencia</a></th>
+        </tr>
+        <tr>
+            <th><a href="#">Nombre</a></th>
+            <th><a href="#">Metodos de entrega</a></th>
+            <th><a href="#">Blog</a></th>
+            <th></th>
+        </tr>
+        <tr>
+            <th><a href="#">Preguntas</a></th>
+        </tr>
+    </table>
+<a href="https://www.instagram.com/" target="_blank" class="instagram-link"><img class="instagram" src="ins.jpg" width="40"></a>
+<a href="https://twitter.com/" target="_blank" class="x-link"><img class="x" src="x.jpg" width="40"></a>
+<a href="https://www.youtube.com/" target="_blank" class="youtube-link"><img class="youtube" src="You.jpg" width="40"></a>
+</footer>
+
+</body>
+</html>
